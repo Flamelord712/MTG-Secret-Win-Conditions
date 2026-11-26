@@ -1,0 +1,1007 @@
+{
+  "version": "1.0.0",
+  "minimumControllerVersion": "1.0.0",
+  "notes": "House-rule objectives; not an exhaustive guarantee of uniqueness against every Magic card. Manual adjudication required.",
+  "conditions": [
+    {
+      "id": 1,
+      "name": "Life Thief",
+      "description": "Gain 50 life in a single turn.",
+      "category": "Life manipulation",
+      "tracking": "single_turn",
+      "target": 50,
+      "minimumPlayers": 2,
+      "enabled": true
+    },
+    {
+      "id": 2,
+      "name": "Death Defier",
+      "description": "Survive being reduced to 5 or less life on three separate turns.",
+      "category": "Life manipulation",
+      "tracking": "cumulative",
+      "target": 3,
+      "minimumPlayers": 2,
+      "enabled": true
+    },
+    {
+      "id": 3,
+      "name": "Blood Sacrifice",
+      "description": "Pay a cumulative total of 40 life.",
+      "category": "Life manipulation",
+      "tracking": "cumulative",
+      "target": 40,
+      "minimumPlayers": 2,
+      "enabled": true
+    },
+    {
+      "id": 4,
+      "name": "Second Chance",
+      "description": "Gain at least 30 life during a turn you began with 5 or less life.",
+      "category": "Life manipulation",
+      "tracking": "single_turn",
+      "target": 30,
+      "minimumPlayers": 2,
+      "enabled": true
+    },
+    {
+      "id": 5,
+      "name": "Perfect Exchange",
+      "description": "Gain and lose exactly 20 life during the same turn.",
+      "category": "Life manipulation",
+      "tracking": "special",
+      "target": null,
+      "minimumPlayers": 2,
+      "enabled": true
+    },
+    {
+      "id": 6,
+      "name": "Balance of Power",
+      "description": "Cause every remaining player to gain and lose life during the same turn.",
+      "category": "Life manipulation",
+      "tracking": "special",
+      "target": null,
+      "minimumPlayers": 2,
+      "enabled": true
+    },
+    {
+      "id": 7,
+      "name": "Last Stand",
+      "description": "Prevent a cumulative total of 40 damage to yourself.",
+      "category": "Life manipulation",
+      "tracking": "cumulative",
+      "target": 40,
+      "minimumPlayers": 2,
+      "enabled": true
+    },
+    {
+      "id": 8,
+      "name": "Blood Economy",
+      "description": "Pay life to cast or activate ten different spells or abilities.",
+      "category": "Life manipulation",
+      "tracking": "cumulative",
+      "target": 10,
+      "minimumPlayers": 2,
+      "enabled": true
+    },
+    {
+      "id": 9,
+      "name": "Near Disaster",
+      "description": "Survive taking 30 or more damage during a single turn.",
+      "category": "Life manipulation",
+      "tracking": "single_turn",
+      "target": 30,
+      "minimumPlayers": 2,
+      "enabled": true
+    },
+    {
+      "id": 10,
+      "name": "Generous Soul",
+      "description": "Cause opponents to gain a combined 60 life.",
+      "category": "Life manipulation",
+      "tracking": "cumulative",
+      "target": 60,
+      "minimumPlayers": 2,
+      "enabled": true
+    },
+    {
+      "id": 11,
+      "name": "David and Goliath",
+      "description": "Kill a creature with at least 10 power in combat using a creature with 2 or less power.",
+      "category": "Combat",
+      "tracking": "achievement",
+      "target": 1,
+      "minimumPlayers": 2,
+      "enabled": true
+    },
+    {
+      "id": 12,
+      "name": "Triple Assault",
+      "description": "Deal at least 15 combat damage to each of three different opponents during a single turn.",
+      "category": "Combat",
+      "tracking": "per_opponent_turn",
+      "target": 15,
+      "minimumPlayers": 4,
+      "enabled": true
+    },
+    {
+      "id": 13,
+      "name": "Unbreakable Defence",
+      "description": "Block and survive combat against 10 attacking creatures in one combat.",
+      "category": "Combat",
+      "tracking": "achievement",
+      "target": 1,
+      "minimumPlayers": 2,
+      "enabled": true
+    },
+    {
+      "id": 14,
+      "name": "Tactical Retreat",
+      "description": "Return five of your attacking creatures to your hand during one combat.",
+      "category": "Combat",
+      "tracking": "achievement",
+      "target": 1,
+      "minimumPlayers": 2,
+      "enabled": true
+    },
+    {
+      "id": 15,
+      "name": "Duelist",
+      "description": "Have the same creature kill five different creatures through combat damage.",
+      "category": "Combat",
+      "tracking": "cumulative",
+      "target": 5,
+      "minimumPlayers": 2,
+      "enabled": true
+    },
+    {
+      "id": 16,
+      "name": "Overkill",
+      "description": "Deal at least 30 excess combat damage to blocking creatures in one combat.",
+      "category": "Combat",
+      "tracking": "achievement",
+      "target": 1,
+      "minimumPlayers": 2,
+      "enabled": true
+    },
+    {
+      "id": 17,
+      "name": "Shield Wall",
+      "description": "Prevent 30 combat damage in a single combat phase.",
+      "category": "Combat",
+      "tracking": "achievement",
+      "target": 1,
+      "minimumPlayers": 2,
+      "enabled": true
+    },
+    {
+      "id": 18,
+      "name": "Last Warrior",
+      "description": "Attack with exactly one creature on seven consecutive turns of your own.",
+      "category": "Combat",
+      "tracking": "consecutive",
+      "target": 7,
+      "minimumPlayers": 2,
+      "enabled": true
+    },
+    {
+      "id": 19,
+      "name": "Forced Warfare",
+      "description": "Cause 15 creatures controlled by opponents to attack players other than yourself.",
+      "category": "Combat",
+      "tracking": "cumulative",
+      "target": 15,
+      "minimumPlayers": 4,
+      "enabled": true
+    },
+    {
+      "id": 20,
+      "name": "Battle Veteran",
+      "description": "Participate in 15 combat phases as the attacking player.",
+      "category": "Combat",
+      "tracking": "cumulative",
+      "target": 15,
+      "minimumPlayers": 2,
+      "enabled": true
+    },
+    {
+      "id": 21,
+      "name": "Land Baron",
+      "description": "Control 25 lands.",
+      "category": "Lands and mana",
+      "tracking": "board_state",
+      "target": 25,
+      "minimumPlayers": 2,
+      "enabled": true
+    },
+    {
+      "id": 22,
+      "name": "Mana Overload",
+      "description": "Produce 50 mana in one turn.",
+      "category": "Lands and mana",
+      "tracking": "single_turn",
+      "target": 50,
+      "minimumPlayers": 2,
+      "enabled": true
+    },
+    {
+      "id": 23,
+      "name": "World Explorer",
+      "description": "Control 15 differently named lands.",
+      "category": "Lands and mana",
+      "tracking": "board_state",
+      "target": 15,
+      "minimumPlayers": 2,
+      "enabled": true
+    },
+    {
+      "id": 24,
+      "name": "Natural Order",
+      "description": "Control 15 basic lands.",
+      "category": "Lands and mana",
+      "tracking": "board_state",
+      "target": 15,
+      "minimumPlayers": 2,
+      "enabled": true
+    },
+    {
+      "id": 25,
+      "name": "Expanding Empire",
+      "description": "Have 10 lands enter under your control in one turn.",
+      "category": "Lands and mana",
+      "tracking": "single_turn",
+      "target": 10,
+      "minimumPlayers": 2,
+      "enabled": true
+    },
+    {
+      "id": 26,
+      "name": "Mana Reserve",
+      "description": "Have 30 unspent mana at once.",
+      "category": "Lands and mana",
+      "tracking": "board_state",
+      "target": 30,
+      "minimumPlayers": 2,
+      "enabled": true
+    },
+    {
+      "id": 27,
+      "name": "Resourceful",
+      "description": "Cast five spells in one turn without spending mana produced by lands.",
+      "category": "Lands and mana",
+      "tracking": "single_turn",
+      "target": 5,
+      "minimumPlayers": 2,
+      "enabled": true
+    },
+    {
+      "id": 28,
+      "name": "Living World",
+      "description": "Deal a combined 20 combat damage to opponents using land creatures.",
+      "category": "Lands and mana",
+      "tracking": "cumulative",
+      "target": 20,
+      "minimumPlayers": 2,
+      "enabled": true
+    },
+    {
+      "id": 29,
+      "name": "Land Reclaimer",
+      "description": "Return 10 lands from your graveyard to the battlefield.",
+      "category": "Lands and mana",
+      "tracking": "cumulative",
+      "target": 10,
+      "minimumPlayers": 2,
+      "enabled": true
+    },
+    {
+      "id": 30,
+      "name": "Limitless Resources",
+      "description": "Spend at least 30 mana casting one spell.",
+      "category": "Lands and mana",
+      "tracking": "achievement",
+      "target": 1,
+      "minimumPlayers": 2,
+      "enabled": true
+    },
+    {
+      "id": 31,
+      "name": "Spell Master",
+      "description": "Cast 10 spells in one turn.",
+      "category": "Spellcasting",
+      "tracking": "single_turn",
+      "target": 10,
+      "minimumPlayers": 2,
+      "enabled": true
+    },
+    {
+      "id": 32,
+      "name": "Archmage",
+      "description": "Cast 40 noncreature spells.",
+      "category": "Spellcasting",
+      "tracking": "cumulative",
+      "target": 40,
+      "minimumPlayers": 2,
+      "enabled": true
+    },
+    {
+      "id": 33,
+      "name": "Spell Collector",
+      "description": "Cast spells representing six different card types.",
+      "category": "Spellcasting",
+      "tracking": "distinct",
+      "target": 6,
+      "minimumPlayers": 2,
+      "enabled": true
+    },
+    {
+      "id": 34,
+      "name": "Copycat",
+      "description": "Copy spells 10 times.",
+      "category": "Spellcasting",
+      "tracking": "cumulative",
+      "target": 10,
+      "minimumPlayers": 2,
+      "enabled": true
+    },
+    {
+      "id": 35,
+      "name": "Denied",
+      "description": "Counter 10 spells controlled by opponents.",
+      "category": "Spellcasting",
+      "tracking": "cumulative",
+      "target": 10,
+      "minimumPlayers": 2,
+      "enabled": true
+    },
+    {
+      "id": 36,
+      "name": "Free Magic",
+      "description": "Cast 10 spells without paying their mana costs.",
+      "category": "Spellcasting",
+      "tracking": "cumulative",
+      "target": 10,
+      "minimumPlayers": 2,
+      "enabled": true
+    },
+    {
+      "id": 37,
+      "name": "Ancient Magic",
+      "description": "Cast five spells with mana value 10 or greater.",
+      "category": "Spellcasting",
+      "tracking": "cumulative",
+      "target": 5,
+      "minimumPlayers": 2,
+      "enabled": true
+    },
+    {
+      "id": 38,
+      "name": "Grave Caster",
+      "description": "Cast 10 spells from your graveyard.",
+      "category": "Spellcasting",
+      "tracking": "cumulative",
+      "target": 10,
+      "minimumPlayers": 2,
+      "enabled": true
+    },
+    {
+      "id": 39,
+      "name": "Beyond Reality",
+      "description": "Cast 10 spells from exile.",
+      "category": "Spellcasting",
+      "tracking": "cumulative",
+      "target": 10,
+      "minimumPlayers": 2,
+      "enabled": true
+    },
+    {
+      "id": 40,
+      "name": "Chain Reaction",
+      "description": "Cast five spells during one opponent’s turn.",
+      "category": "Spellcasting",
+      "tracking": "single_turn",
+      "target": 5,
+      "minimumPlayers": 2,
+      "enabled": true
+    },
+    {
+      "id": 41,
+      "name": "Merchant",
+      "description": "Sacrifice a cumulative total of 30 Treasures for mana.",
+      "category": "Artifacts and enchantments",
+      "tracking": "cumulative",
+      "target": 30,
+      "minimumPlayers": 2,
+      "enabled": true
+    },
+    {
+      "id": 42,
+      "name": "Industrial Revolution",
+      "description": "Activate abilities of 15 different artifacts.",
+      "category": "Artifacts and enchantments",
+      "tracking": "distinct",
+      "target": 15,
+      "minimumPlayers": 2,
+      "enabled": true
+    },
+    {
+      "id": 43,
+      "name": "Divine Blessing",
+      "description": "Control 15 enchantments.",
+      "category": "Artifacts and enchantments",
+      "tracking": "board_state",
+      "target": 15,
+      "minimumPlayers": 2,
+      "enabled": true
+    },
+    {
+      "id": 44,
+      "name": "Master Craftsman",
+      "description": "Attach Equipment to 10 different creatures throughout the game.",
+      "category": "Artifacts and enchantments",
+      "tracking": "distinct",
+      "target": 10,
+      "minimumPlayers": 2,
+      "enabled": true
+    },
+    {
+      "id": 45,
+      "name": "Voltron Champion",
+      "description": "Control a creature with 10 attached Equipment and/or Auras.",
+      "category": "Artifacts and enchantments",
+      "tracking": "board_state",
+      "target": 10,
+      "minimumPlayers": 2,
+      "enabled": true
+    },
+    {
+      "id": 46,
+      "name": "Relic Restorer",
+      "description": "Return 10 artifact cards from your graveyard to the battlefield.",
+      "category": "Artifacts and enchantments",
+      "tracking": "cumulative",
+      "target": 10,
+      "minimumPlayers": 2,
+      "enabled": true
+    },
+    {
+      "id": 47,
+      "name": "Feast of Kings",
+      "description": "Sacrifice 20 Food tokens to gain life.",
+      "category": "Artifacts and enchantments",
+      "tracking": "cumulative",
+      "target": 20,
+      "minimumPlayers": 2,
+      "enabled": true
+    },
+    {
+      "id": 48,
+      "name": "Master Detective",
+      "description": "Sacrifice 15 Clue tokens to draw cards.",
+      "category": "Artifacts and enchantments",
+      "tracking": "cumulative",
+      "target": 15,
+      "minimumPlayers": 2,
+      "enabled": true
+    },
+    {
+      "id": 49,
+      "name": "Storyteller",
+      "description": "Resolve the final chapter ability of five Sagas.",
+      "category": "Artifacts and enchantments",
+      "tracking": "cumulative",
+      "target": 5,
+      "minimumPlayers": 2,
+      "enabled": true
+    },
+    {
+      "id": 50,
+      "name": "Cursed Kingdom",
+      "description": "Have at least two opponents each enchanted by five Auras you control.",
+      "category": "Artifacts and enchantments",
+      "tracking": "special",
+      "target": null,
+      "minimumPlayers": 2,
+      "enabled": true
+    },
+    {
+      "id": 51,
+      "name": "Recycling Centre",
+      "description": "Shuffle 30 cards from your graveyard into your library through effects you control.",
+      "category": "Graveyard and exile",
+      "tracking": "cumulative",
+      "target": 30,
+      "minimumPlayers": 2,
+      "enabled": true
+    },
+    {
+      "id": 52,
+      "name": "Necromancer",
+      "description": "Return 15 creature cards from your graveyard to the battlefield.",
+      "category": "Graveyard and exile",
+      "tracking": "cumulative",
+      "target": 15,
+      "minimumPlayers": 2,
+      "enabled": true
+    },
+    {
+      "id": 53,
+      "name": "Dimensional Traveller",
+      "description": "Play 15 cards from exile.",
+      "category": "Graveyard and exile",
+      "tracking": "cumulative",
+      "target": 15,
+      "minimumPlayers": 2,
+      "enabled": true
+    },
+    {
+      "id": 54,
+      "name": "Soul Collector",
+      "description": "Exile 30 cards owned by opponents.",
+      "category": "Graveyard and exile",
+      "tracking": "cumulative",
+      "target": 30,
+      "minimumPlayers": 2,
+      "enabled": true
+    },
+    {
+      "id": 55,
+      "name": "Death’s Army",
+      "description": "Have 20 creatures you control die in one turn.",
+      "category": "Graveyard and exile",
+      "tracking": "single_turn",
+      "target": 20,
+      "minimumPlayers": 2,
+      "enabled": true
+    },
+    {
+      "id": 56,
+      "name": "Resurrection",
+      "description": "Return five different permanent cards from your graveyard to your hand in one turn.",
+      "category": "Graveyard and exile",
+      "tracking": "single_turn",
+      "target": 5,
+      "minimumPlayers": 2,
+      "enabled": true
+    },
+    {
+      "id": 57,
+      "name": "Legendary Revival",
+      "description": "Return seven different legendary cards from your graveyard to your hand or battlefield.",
+      "category": "Graveyard and exile",
+      "tracking": "distinct",
+      "target": 7,
+      "minimumPlayers": 2,
+      "enabled": true
+    },
+    {
+      "id": 58,
+      "name": "Memory Loss",
+      "description": "Mill 30 cards from your own library in one turn.",
+      "category": "Graveyard and exile",
+      "tracking": "single_turn",
+      "target": 30,
+      "minimumPlayers": 2,
+      "enabled": true
+    },
+    {
+      "id": 59,
+      "name": "Grave Robber",
+      "description": "Put 10 permanent cards from opponents’ graveyards onto the battlefield under your control.",
+      "category": "Graveyard and exile",
+      "tracking": "cumulative",
+      "target": 10,
+      "minimumPlayers": 2,
+      "enabled": true
+    },
+    {
+      "id": 60,
+      "name": "Eternal Cycle",
+      "description": "Return the same nontoken creature card from your graveyard to the battlefield five times.",
+      "category": "Graveyard and exile",
+      "tracking": "cumulative",
+      "target": 5,
+      "minimumPlayers": 2,
+      "enabled": true
+    },
+    {
+      "id": 61,
+      "name": "Commander Supreme",
+      "description": "Cast your commanders from the command zone a combined seven times.",
+      "category": "Commander challenges",
+      "tracking": "cumulative",
+      "target": 7,
+      "minimumPlayers": 2,
+      "enabled": true
+    },
+    {
+      "id": 62,
+      "name": "Legendary Slayer",
+      "description": "Destroy 10 creatures through damage dealt by your commander.",
+      "category": "Commander challenges",
+      "tracking": "cumulative",
+      "target": 10,
+      "minimumPlayers": 2,
+      "enabled": true
+    },
+    {
+      "id": 63,
+      "name": "Commander Assassin",
+      "description": "Destroy or exile opponents’ commanders a combined 10 times.",
+      "category": "Commander challenges",
+      "tracking": "cumulative",
+      "target": 10,
+      "minimumPlayers": 2,
+      "enabled": true
+    },
+    {
+      "id": 64,
+      "name": "Legendary Protection",
+      "description": "Keep the same commander continuously under your control for seven turn cycles.",
+      "category": "Commander challenges",
+      "tracking": "consecutive",
+      "target": 7,
+      "minimumPlayers": 2,
+      "enabled": true
+    },
+    {
+      "id": 65,
+      "name": "Independent Army",
+      "description": "Complete 12 of your own turns without casting any of your commanders.",
+      "category": "Commander challenges",
+      "tracking": "cumulative",
+      "target": 12,
+      "minimumPlayers": 2,
+      "enabled": true
+    },
+    {
+      "id": 66,
+      "name": "Commander Duel",
+      "description": "Have your commander kill three different opposing commanders through damage.",
+      "category": "Commander challenges",
+      "tracking": "distinct",
+      "target": 3,
+      "minimumPlayers": 2,
+      "enabled": true
+    },
+    {
+      "id": 67,
+      "name": "Expensive Legend",
+      "description": "Pay a cumulative total of 30 mana in commander tax.",
+      "category": "Commander challenges",
+      "tracking": "cumulative",
+      "target": 30,
+      "minimumPlayers": 2,
+      "enabled": true
+    },
+    {
+      "id": 68,
+      "name": "Commander Collector",
+      "description": "Control three commanders owned by opponents.",
+      "category": "Commander challenges",
+      "tracking": "board_state",
+      "target": 3,
+      "minimumPlayers": 2,
+      "enabled": true
+    },
+    {
+      "id": 69,
+      "name": "Ultimate Sacrifice",
+      "description": "Sacrifice commanders you own a combined five times.",
+      "category": "Commander challenges",
+      "tracking": "cumulative",
+      "target": 5,
+      "minimumPlayers": 2,
+      "enabled": true
+    },
+    {
+      "id": 70,
+      "name": "Legendary Arrival",
+      "description": "Have commanders you own enter the battlefield 15 times.",
+      "category": "Commander challenges",
+      "tracking": "cumulative",
+      "target": 15,
+      "minimumPlayers": 2,
+      "enabled": true
+    },
+    {
+      "id": 71,
+      "name": "Political Mastermind",
+      "description": "Have at least two remaining opponents each control three permanents you own.",
+      "category": "Politics and interaction",
+      "tracking": "special",
+      "target": null,
+      "minimumPlayers": 4,
+      "enabled": true
+    },
+    {
+      "id": 72,
+      "name": "Grand Theft",
+      "description": "Control 10 permanents owned by opponents.",
+      "category": "Politics and interaction",
+      "tracking": "board_state",
+      "target": 10,
+      "minimumPlayers": 2,
+      "enabled": true
+    },
+    {
+      "id": 73,
+      "name": "Generosity",
+      "description": "Cause opponents to draw a combined 30 cards.",
+      "category": "Politics and interaction",
+      "tracking": "cumulative",
+      "target": 30,
+      "minimumPlayers": 2,
+      "enabled": true
+    },
+    {
+      "id": 74,
+      "name": "Peacekeeper",
+      "description": "Complete seven turn cycles without attacking or causing an opponent to lose life.",
+      "category": "Politics and interaction",
+      "tracking": "consecutive",
+      "target": 7,
+      "minimumPlayers": 2,
+      "enabled": true
+    },
+    {
+      "id": 75,
+      "name": "Mass Destruction",
+      "description": "Destroy 20 permanents in one turn.",
+      "category": "Politics and interaction",
+      "tracking": "single_turn",
+      "target": 20,
+      "minimumPlayers": 2,
+      "enabled": true
+    },
+    {
+      "id": 76,
+      "name": "Forced Retreat",
+      "description": "Return 20 opposing permanents to their owners’ hands.",
+      "category": "Politics and interaction",
+      "tracking": "cumulative",
+      "target": 20,
+      "minimumPlayers": 2,
+      "enabled": true
+    },
+    {
+      "id": 77,
+      "name": "Mind Games",
+      "description": "Cause opponents to discard a combined 25 cards.",
+      "category": "Politics and interaction",
+      "tracking": "cumulative",
+      "target": 25,
+      "minimumPlayers": 2,
+      "enabled": true
+    },
+    {
+      "id": 78,
+      "name": "False Allegiance",
+      "description": "Control at least three permanents owned by each of two different opponents.",
+      "category": "Politics and interaction",
+      "tracking": "special",
+      "target": null,
+      "minimumPlayers": 4,
+      "enabled": true
+    },
+    {
+      "id": 79,
+      "name": "Identity Theft",
+      "description": "Cast five spells owned by each of three different opponents.",
+      "category": "Politics and interaction",
+      "tracking": "per_opponent",
+      "target": 5,
+      "minimumPlayers": 4,
+      "enabled": true
+    },
+    {
+      "id": 80,
+      "name": "Public Enemy",
+      "description": "Survive a turn cycle in which three different opponents deal combat damage to you.",
+      "category": "Politics and interaction",
+      "tracking": "achievement",
+      "target": 1,
+      "minimumPlayers": 4,
+      "enabled": true
+    },
+    {
+      "id": 81,
+      "name": "Knowledge Seeker",
+      "description": "Draw 20 cards in one turn.",
+      "category": "Abilities and mechanics",
+      "tracking": "single_turn",
+      "target": 20,
+      "minimumPlayers": 2,
+      "enabled": true
+    },
+    {
+      "id": 82,
+      "name": "Future Sight",
+      "description": "Scry a cumulative total of 50 cards.",
+      "category": "Abilities and mechanics",
+      "tracking": "cumulative",
+      "target": 50,
+      "minimumPlayers": 2,
+      "enabled": true
+    },
+    {
+      "id": 83,
+      "name": "Counter Removal",
+      "description": "Remove a cumulative total of 30 counters from permanents.",
+      "category": "Abilities and mechanics",
+      "tracking": "cumulative",
+      "target": 30,
+      "minimumPlayers": 2,
+      "enabled": true
+    },
+    {
+      "id": 84,
+      "name": "Devolution",
+      "description": "Remove 10 +1/+1 counters from creatures you control through your own spells or abilities.",
+      "category": "Abilities and mechanics",
+      "tracking": "cumulative",
+      "target": 10,
+      "minimumPlayers": 2,
+      "enabled": true
+    },
+    {
+      "id": 85,
+      "name": "Counter Collector",
+      "description": "Control permanents with seven different kinds of counters among them.",
+      "category": "Abilities and mechanics",
+      "tracking": "board_state",
+      "target": 7,
+      "minimumPlayers": 2,
+      "enabled": true
+    },
+    {
+      "id": 86,
+      "name": "Planeswalker Council",
+      "description": "Control five planeswalkers.",
+      "category": "Abilities and mechanics",
+      "tracking": "board_state",
+      "target": 5,
+      "minimumPlayers": 2,
+      "enabled": true
+    },
+    {
+      "id": 87,
+      "name": "Ultimate Power",
+      "description": "Activate five loyalty abilities with a cost of −5 or lower.",
+      "category": "Abilities and mechanics",
+      "tracking": "cumulative",
+      "target": 5,
+      "minimumPlayers": 2,
+      "enabled": true
+    },
+    {
+      "id": 88,
+      "name": "Proliferation",
+      "description": "Proliferate 15 times.",
+      "category": "Abilities and mechanics",
+      "tracking": "cumulative",
+      "target": 15,
+      "minimumPlayers": 2,
+      "enabled": true
+    },
+    {
+      "id": 89,
+      "name": "Trigger Happy",
+      "description": "Have 30 triggered abilities you control resolve in one turn.",
+      "category": "Abilities and mechanics",
+      "tracking": "single_turn",
+      "target": 30,
+      "minimumPlayers": 2,
+      "enabled": true
+    },
+    {
+      "id": 90,
+      "name": "Activated Overload",
+      "description": "Activate 30 nonmana abilities in one turn.",
+      "category": "Abilities and mechanics",
+      "tracking": "single_turn",
+      "target": 30,
+      "minimumPlayers": 2,
+      "enabled": true
+    },
+    {
+      "id": 91,
+      "name": "Perfect Balance",
+      "description": "Cast exactly one spell and play exactly one land on seven consecutive turns of your own.",
+      "category": "Chaos and unusual",
+      "tracking": "consecutive",
+      "target": 7,
+      "minimumPlayers": 2,
+      "enabled": true
+    },
+    {
+      "id": 92,
+      "name": "Transformation",
+      "description": "Transform permanents you control a combined 15 times.",
+      "category": "Chaos and unusual",
+      "tracking": "cumulative",
+      "target": 15,
+      "minimumPlayers": 2,
+      "enabled": true
+    },
+    {
+      "id": 93,
+      "name": "Lucky Seven",
+      "description": "Cast seven spells with mana value seven.",
+      "category": "Chaos and unusual",
+      "tracking": "cumulative",
+      "target": 7,
+      "minimumPlayers": 2,
+      "enabled": true
+    },
+    {
+      "id": 94,
+      "name": "Rebuilding",
+      "description": "Control five or more nonland permanents after losing all your nonland permanents on three separate occasions.",
+      "category": "Chaos and unusual",
+      "tracking": "cumulative",
+      "target": 3,
+      "minimumPlayers": 2,
+      "enabled": true
+    },
+    {
+      "id": 95,
+      "name": "Blink Master",
+      "description": "Exile and return your permanents a combined 20 times through your spells or abilities.",
+      "category": "Chaos and unusual",
+      "tracking": "cumulative",
+      "target": 20,
+      "minimumPlayers": 2,
+      "enabled": true
+    },
+    {
+      "id": 96,
+      "name": "Second-Hand Magic",
+      "description": "Copy 10 spells controlled by opponents.",
+      "category": "Chaos and unusual",
+      "tracking": "cumulative",
+      "target": 10,
+      "minimumPlayers": 2,
+      "enabled": true
+    },
+    {
+      "id": 97,
+      "name": "Token Traveller",
+      "description": "Deal combat damage to opponents using five different types of creature tokens.",
+      "category": "Chaos and unusual",
+      "tracking": "distinct",
+      "target": 5,
+      "minimumPlayers": 2,
+      "enabled": true
+    },
+    {
+      "id": 98,
+      "name": "Everything Must Go",
+      "description": "Cause 30 permanents to leave the battlefield in one turn.",
+      "category": "Chaos and unusual",
+      "tracking": "single_turn",
+      "target": 30,
+      "minimumPlayers": 2,
+      "enabled": true
+    },
+    {
+      "id": 99,
+      "name": "Master Explorer",
+      "description": "Search your library 20 times through spells or abilities you control.",
+      "category": "Chaos and unusual",
+      "tracking": "cumulative",
+      "target": 20,
+      "minimumPlayers": 2,
+      "enabled": true
+    },
+    {
+      "id": 100,
+      "name": "Chaos Champion",
+      "description": "Complete two additional randomly assigned objectives (reroll duplicates and #100).",
+      "category": "Chaos and unusual",
+      "tracking": "composite",
+      "target": 2,
+      "minimumPlayers": 2,
+      "enabled": true
+    }
+  ]
+}
