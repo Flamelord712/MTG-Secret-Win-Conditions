@@ -1002,6 +1002,16 @@
       "target": 2,
       "minimumPlayers": 2,
       "enabled": true
+    },
+    {
+      "id": 101,
+      "name": "NONE",
+      "description": "You have no extra win condition. Win the game normally.",
+      "category": "Special",
+      "tracking": "none",
+      "target": 0,
+      "minimumPlayers": 2,
+      "enabled": true
     }
   ]
 }
