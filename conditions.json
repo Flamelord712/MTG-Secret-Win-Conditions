@@ -1038,14 +1038,14 @@
     {
       "id": 87,
       "name": "Ultimate Power",
-      "description": "Activate five loyalty abilities with a cost of −5 or lower.",
+      "description": "Remove a cumulative total of 20 loyalty counters from planeswalkers you control by activating loyalty abilities.",
       "category": "Abilities and mechanics",
       "tracking": "cumulative",
-      "target": 5,
+      "target": 20,
       "minimumPlayers": 2,
       "enabled": true,
-      "weight": 10,
-      "difficulty": "Easy"
+      "weight": 5,
+      "difficulty": "Hard"
     },
     {
       "id": 88,
@@ -1214,6 +1214,18 @@
       "enabled": true,
       "weight": 3,
       "difficulty": "Special"
+    },
+    {
+      "id": 102,
+      "name": "Rising Power",
+      "description": "Add a cumulative total of 20 loyalty counters to planeswalkers you control by activating loyalty abilities.",
+      "category": "Abilities and mechanics",
+      "tracking": "cumulative",
+      "target": 20,
+      "minimumPlayers": 2,
+      "enabled": true,
+      "weight": 8,
+      "difficulty": "Moderate"
     }
   ]
 }
