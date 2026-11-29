@@ -1044,8 +1044,8 @@
       "target": 5,
       "minimumPlayers": 2,
       "enabled": true,
-      "weight": 1,
-      "difficulty": "Extreme"
+      "weight": 10,
+      "difficulty": "Easy"
     },
     {
       "id": 88,
