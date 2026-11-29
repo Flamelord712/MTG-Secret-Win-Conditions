@@ -1098,10 +1098,10 @@
     {
       "id": 92,
       "name": "Transformation",
-      "description": "Transform permanents you control a combined 15 times.",
+      "description": "Transform permanents you control a combined 10 times.",
       "category": "Chaos and unusual",
       "tracking": "cumulative",
-      "target": 15,
+      "target": 10,
       "minimumPlayers": 2,
       "enabled": true,
       "weight": 3,
