@@ -11,7 +11,9 @@
       "tracking": "single_turn",
       "target": 50,
       "minimumPlayers": 2,
-      "enabled": true
+      "enabled": true,
+      "weight": 3,
+      "difficulty": "Very Hard"
     },
     {
       "id": 2,
@@ -21,7 +23,9 @@
       "tracking": "cumulative",
       "target": 3,
       "minimumPlayers": 2,
-      "enabled": true
+      "enabled": true,
+      "weight": 3,
+      "difficulty": "Very Hard"
     },
     {
       "id": 3,
@@ -31,7 +35,9 @@
       "tracking": "cumulative",
       "target": 40,
       "minimumPlayers": 2,
-      "enabled": true
+      "enabled": true,
+      "weight": 5,
+      "difficulty": "Hard"
     },
     {
       "id": 4,
@@ -41,7 +47,9 @@
       "tracking": "single_turn",
       "target": 30,
       "minimumPlayers": 2,
-      "enabled": true
+      "enabled": true,
+      "weight": 1,
+      "difficulty": "Extreme"
     },
     {
       "id": 5,
@@ -51,7 +59,9 @@
       "tracking": "special",
       "target": null,
       "minimumPlayers": 2,
-      "enabled": true
+      "enabled": true,
+      "weight": 1,
+      "difficulty": "Extreme"
     },
     {
       "id": 6,
@@ -61,7 +71,9 @@
       "tracking": "special",
       "target": null,
       "minimumPlayers": 2,
-      "enabled": true
+      "enabled": true,
+      "weight": 3,
+      "difficulty": "Very Hard"
     },
     {
       "id": 7,
@@ -71,7 +83,9 @@
       "tracking": "cumulative",
       "target": 40,
       "minimumPlayers": 2,
-      "enabled": true
+      "enabled": true,
+      "weight": 3,
+      "difficulty": "Very Hard"
     },
     {
       "id": 8,
@@ -81,7 +95,9 @@
       "tracking": "cumulative",
       "target": 10,
       "minimumPlayers": 2,
-      "enabled": true
+      "enabled": true,
+      "weight": 5,
+      "difficulty": "Hard"
     },
     {
       "id": 9,
@@ -91,7 +107,9 @@
       "tracking": "single_turn",
       "target": 30,
       "minimumPlayers": 2,
-      "enabled": true
+      "enabled": true,
+      "weight": 8,
+      "difficulty": "Moderate"
     },
     {
       "id": 10,
@@ -101,7 +119,9 @@
       "tracking": "cumulative",
       "target": 60,
       "minimumPlayers": 2,
-      "enabled": true
+      "enabled": true,
+      "weight": 5,
+      "difficulty": "Hard"
     },
     {
       "id": 11,
@@ -111,7 +131,9 @@
       "tracking": "achievement",
       "target": 1,
       "minimumPlayers": 2,
-      "enabled": true
+      "enabled": true,
+      "weight": 8,
+      "difficulty": "Moderate"
     },
     {
       "id": 12,
@@ -121,7 +143,9 @@
       "tracking": "per_opponent_turn",
       "target": 15,
       "minimumPlayers": 4,
-      "enabled": true
+      "enabled": true,
+      "weight": 1,
+      "difficulty": "Extreme"
     },
     {
       "id": 13,
@@ -131,7 +155,9 @@
       "tracking": "achievement",
       "target": 1,
       "minimumPlayers": 2,
-      "enabled": true
+      "enabled": true,
+      "weight": 3,
+      "difficulty": "Very Hard"
     },
     {
       "id": 14,
@@ -141,7 +167,9 @@
       "tracking": "achievement",
       "target": 1,
       "minimumPlayers": 2,
-      "enabled": true
+      "enabled": true,
+      "weight": 1,
+      "difficulty": "Extreme"
     },
     {
       "id": 15,
@@ -151,7 +179,9 @@
       "tracking": "cumulative",
       "target": 5,
       "minimumPlayers": 2,
-      "enabled": true
+      "enabled": true,
+      "weight": 3,
+      "difficulty": "Very Hard"
     },
     {
       "id": 16,
@@ -161,7 +191,9 @@
       "tracking": "achievement",
       "target": 1,
       "minimumPlayers": 2,
-      "enabled": true
+      "enabled": true,
+      "weight": 1,
+      "difficulty": "Extreme"
     },
     {
       "id": 17,
@@ -171,7 +203,9 @@
       "tracking": "achievement",
       "target": 1,
       "minimumPlayers": 2,
-      "enabled": true
+      "enabled": true,
+      "weight": 3,
+      "difficulty": "Very Hard"
     },
     {
       "id": 18,
@@ -181,7 +215,9 @@
       "tracking": "consecutive",
       "target": 7,
       "minimumPlayers": 2,
-      "enabled": true
+      "enabled": true,
+      "weight": 8,
+      "difficulty": "Moderate"
     },
     {
       "id": 19,
@@ -191,7 +227,9 @@
       "tracking": "cumulative",
       "target": 15,
       "minimumPlayers": 4,
-      "enabled": true
+      "enabled": true,
+      "weight": 5,
+      "difficulty": "Hard"
     },
     {
       "id": 20,
@@ -201,7 +239,9 @@
       "tracking": "cumulative",
       "target": 15,
       "minimumPlayers": 2,
-      "enabled": true
+      "enabled": true,
+      "weight": 5,
+      "difficulty": "Hard"
     },
     {
       "id": 21,
@@ -211,7 +251,9 @@
       "tracking": "board_state",
       "target": 25,
       "minimumPlayers": 2,
-      "enabled": true
+      "enabled": true,
+      "weight": 3,
+      "difficulty": "Very Hard"
     },
     {
       "id": 22,
@@ -221,7 +263,9 @@
       "tracking": "single_turn",
       "target": 50,
       "minimumPlayers": 2,
-      "enabled": true
+      "enabled": true,
+      "weight": 3,
+      "difficulty": "Very Hard"
     },
     {
       "id": 23,
@@ -231,7 +275,9 @@
       "tracking": "board_state",
       "target": 15,
       "minimumPlayers": 2,
-      "enabled": true
+      "enabled": true,
+      "weight": 5,
+      "difficulty": "Hard"
     },
     {
       "id": 24,
@@ -241,7 +287,9 @@
       "tracking": "board_state",
       "target": 15,
       "minimumPlayers": 2,
-      "enabled": true
+      "enabled": true,
+      "weight": 5,
+      "difficulty": "Hard"
     },
     {
       "id": 25,
@@ -251,7 +299,9 @@
       "tracking": "single_turn",
       "target": 10,
       "minimumPlayers": 2,
-      "enabled": true
+      "enabled": true,
+      "weight": 3,
+      "difficulty": "Very Hard"
     },
     {
       "id": 26,
@@ -261,7 +311,9 @@
       "tracking": "board_state",
       "target": 30,
       "minimumPlayers": 2,
-      "enabled": true
+      "enabled": true,
+      "weight": 3,
+      "difficulty": "Very Hard"
     },
     {
       "id": 27,
@@ -271,7 +323,9 @@
       "tracking": "single_turn",
       "target": 5,
       "minimumPlayers": 2,
-      "enabled": true
+      "enabled": true,
+      "weight": 8,
+      "difficulty": "Moderate"
     },
     {
       "id": 28,
@@ -281,7 +335,9 @@
       "tracking": "cumulative",
       "target": 20,
       "minimumPlayers": 2,
-      "enabled": true
+      "enabled": true,
+      "weight": 3,
+      "difficulty": "Very Hard"
     },
     {
       "id": 29,
@@ -291,7 +347,9 @@
       "tracking": "cumulative",
       "target": 10,
       "minimumPlayers": 2,
-      "enabled": true
+      "enabled": true,
+      "weight": 3,
+      "difficulty": "Very Hard"
     },
     {
       "id": 30,
@@ -301,7 +359,9 @@
       "tracking": "achievement",
       "target": 1,
       "minimumPlayers": 2,
-      "enabled": true
+      "enabled": true,
+      "weight": 3,
+      "difficulty": "Very Hard"
     },
     {
       "id": 31,
@@ -311,7 +371,9 @@
       "tracking": "single_turn",
       "target": 10,
       "minimumPlayers": 2,
-      "enabled": true
+      "enabled": true,
+      "weight": 5,
+      "difficulty": "Hard"
     },
     {
       "id": 32,
@@ -321,7 +383,9 @@
       "tracking": "cumulative",
       "target": 40,
       "minimumPlayers": 2,
-      "enabled": true
+      "enabled": true,
+      "weight": 5,
+      "difficulty": "Hard"
     },
     {
       "id": 33,
@@ -331,7 +395,9 @@
       "tracking": "distinct",
       "target": 6,
       "minimumPlayers": 2,
-      "enabled": true
+      "enabled": true,
+      "weight": 10,
+      "difficulty": "Easy"
     },
     {
       "id": 34,
@@ -341,7 +407,9 @@
       "tracking": "cumulative",
       "target": 10,
       "minimumPlayers": 2,
-      "enabled": true
+      "enabled": true,
+      "weight": 5,
+      "difficulty": "Hard"
     },
     {
       "id": 35,
@@ -351,7 +419,9 @@
       "tracking": "cumulative",
       "target": 10,
       "minimumPlayers": 2,
-      "enabled": true
+      "enabled": true,
+      "weight": 5,
+      "difficulty": "Hard"
     },
     {
       "id": 36,
@@ -361,7 +431,9 @@
       "tracking": "cumulative",
       "target": 10,
       "minimumPlayers": 2,
-      "enabled": true
+      "enabled": true,
+      "weight": 5,
+      "difficulty": "Hard"
     },
     {
       "id": 37,
@@ -371,7 +443,9 @@
       "tracking": "cumulative",
       "target": 5,
       "minimumPlayers": 2,
-      "enabled": true
+      "enabled": true,
+      "weight": 3,
+      "difficulty": "Very Hard"
     },
     {
       "id": 38,
@@ -381,7 +455,9 @@
       "tracking": "cumulative",
       "target": 10,
       "minimumPlayers": 2,
-      "enabled": true
+      "enabled": true,
+      "weight": 5,
+      "difficulty": "Hard"
     },
     {
       "id": 39,
@@ -391,7 +467,9 @@
       "tracking": "cumulative",
       "target": 10,
       "minimumPlayers": 2,
-      "enabled": true
+      "enabled": true,
+      "weight": 5,
+      "difficulty": "Hard"
     },
     {
       "id": 40,
@@ -401,7 +479,9 @@
       "tracking": "single_turn",
       "target": 5,
       "minimumPlayers": 2,
-      "enabled": true
+      "enabled": true,
+      "weight": 8,
+      "difficulty": "Moderate"
     },
     {
       "id": 41,
@@ -411,7 +491,9 @@
       "tracking": "cumulative",
       "target": 30,
       "minimumPlayers": 2,
-      "enabled": true
+      "enabled": true,
+      "weight": 5,
+      "difficulty": "Hard"
     },
     {
       "id": 42,
@@ -421,7 +503,9 @@
       "tracking": "distinct",
       "target": 15,
       "minimumPlayers": 2,
-      "enabled": true
+      "enabled": true,
+      "weight": 5,
+      "difficulty": "Hard"
     },
     {
       "id": 43,
@@ -431,7 +515,9 @@
       "tracking": "board_state",
       "target": 15,
       "minimumPlayers": 2,
-      "enabled": true
+      "enabled": true,
+      "weight": 3,
+      "difficulty": "Very Hard"
     },
     {
       "id": 44,
@@ -441,7 +527,9 @@
       "tracking": "distinct",
       "target": 10,
       "minimumPlayers": 2,
-      "enabled": true
+      "enabled": true,
+      "weight": 8,
+      "difficulty": "Moderate"
     },
     {
       "id": 45,
@@ -451,7 +539,9 @@
       "tracking": "board_state",
       "target": 10,
       "minimumPlayers": 2,
-      "enabled": true
+      "enabled": true,
+      "weight": 3,
+      "difficulty": "Very Hard"
     },
     {
       "id": 46,
@@ -461,7 +551,9 @@
       "tracking": "cumulative",
       "target": 10,
       "minimumPlayers": 2,
-      "enabled": true
+      "enabled": true,
+      "weight": 5,
+      "difficulty": "Hard"
     },
     {
       "id": 47,
@@ -471,7 +563,9 @@
       "tracking": "cumulative",
       "target": 20,
       "minimumPlayers": 2,
-      "enabled": true
+      "enabled": true,
+      "weight": 3,
+      "difficulty": "Very Hard"
     },
     {
       "id": 48,
@@ -481,7 +575,9 @@
       "tracking": "cumulative",
       "target": 15,
       "minimumPlayers": 2,
-      "enabled": true
+      "enabled": true,
+      "weight": 5,
+      "difficulty": "Hard"
     },
     {
       "id": 49,
@@ -491,7 +587,9 @@
       "tracking": "cumulative",
       "target": 5,
       "minimumPlayers": 2,
-      "enabled": true
+      "enabled": true,
+      "weight": 5,
+      "difficulty": "Hard"
     },
     {
       "id": 50,
@@ -501,7 +599,9 @@
       "tracking": "special",
       "target": null,
       "minimumPlayers": 2,
-      "enabled": true
+      "enabled": true,
+      "weight": 1,
+      "difficulty": "Extreme"
     },
     {
       "id": 51,
@@ -511,7 +611,9 @@
       "tracking": "cumulative",
       "target": 30,
       "minimumPlayers": 2,
-      "enabled": true
+      "enabled": true,
+      "weight": 3,
+      "difficulty": "Very Hard"
     },
     {
       "id": 52,
@@ -521,7 +623,9 @@
       "tracking": "cumulative",
       "target": 15,
       "minimumPlayers": 2,
-      "enabled": true
+      "enabled": true,
+      "weight": 5,
+      "difficulty": "Hard"
     },
     {
       "id": 53,
@@ -531,7 +635,9 @@
       "tracking": "cumulative",
       "target": 15,
       "minimumPlayers": 2,
-      "enabled": true
+      "enabled": true,
+      "weight": 8,
+      "difficulty": "Moderate"
     },
     {
       "id": 54,
@@ -541,7 +647,9 @@
       "tracking": "cumulative",
       "target": 30,
       "minimumPlayers": 2,
-      "enabled": true
+      "enabled": true,
+      "weight": 8,
+      "difficulty": "Moderate"
     },
     {
       "id": 55,
@@ -551,7 +659,9 @@
       "tracking": "single_turn",
       "target": 20,
       "minimumPlayers": 2,
-      "enabled": true
+      "enabled": true,
+      "weight": 5,
+      "difficulty": "Hard"
     },
     {
       "id": 56,
@@ -561,7 +671,9 @@
       "tracking": "single_turn",
       "target": 5,
       "minimumPlayers": 2,
-      "enabled": true
+      "enabled": true,
+      "weight": 3,
+      "difficulty": "Very Hard"
     },
     {
       "id": 57,
@@ -571,7 +683,9 @@
       "tracking": "distinct",
       "target": 7,
       "minimumPlayers": 2,
-      "enabled": true
+      "enabled": true,
+      "weight": 3,
+      "difficulty": "Very Hard"
     },
     {
       "id": 58,
@@ -581,7 +695,9 @@
       "tracking": "single_turn",
       "target": 30,
       "minimumPlayers": 2,
-      "enabled": true
+      "enabled": true,
+      "weight": 5,
+      "difficulty": "Hard"
     },
     {
       "id": 59,
@@ -591,7 +707,9 @@
       "tracking": "cumulative",
       "target": 10,
       "minimumPlayers": 2,
-      "enabled": true
+      "enabled": true,
+      "weight": 3,
+      "difficulty": "Very Hard"
     },
     {
       "id": 60,
@@ -601,7 +719,9 @@
       "tracking": "cumulative",
       "target": 5,
       "minimumPlayers": 2,
-      "enabled": true
+      "enabled": true,
+      "weight": 5,
+      "difficulty": "Hard"
     },
     {
       "id": 61,
@@ -611,7 +731,9 @@
       "tracking": "cumulative",
       "target": 7,
       "minimumPlayers": 2,
-      "enabled": true
+      "enabled": true,
+      "weight": 3,
+      "difficulty": "Very Hard"
     },
     {
       "id": 62,
@@ -621,7 +743,9 @@
       "tracking": "cumulative",
       "target": 10,
       "minimumPlayers": 2,
-      "enabled": true
+      "enabled": true,
+      "weight": 3,
+      "difficulty": "Very Hard"
     },
     {
       "id": 63,
@@ -631,7 +755,9 @@
       "tracking": "cumulative",
       "target": 10,
       "minimumPlayers": 2,
-      "enabled": true
+      "enabled": true,
+      "weight": 5,
+      "difficulty": "Hard"
     },
     {
       "id": 64,
@@ -641,7 +767,9 @@
       "tracking": "consecutive",
       "target": 7,
       "minimumPlayers": 2,
-      "enabled": true
+      "enabled": true,
+      "weight": 8,
+      "difficulty": "Moderate"
     },
     {
       "id": 65,
@@ -651,7 +779,9 @@
       "tracking": "cumulative",
       "target": 12,
       "minimumPlayers": 2,
-      "enabled": true
+      "enabled": true,
+      "weight": 5,
+      "difficulty": "Hard"
     },
     {
       "id": 66,
@@ -661,7 +791,9 @@
       "tracking": "distinct",
       "target": 3,
       "minimumPlayers": 2,
-      "enabled": true
+      "enabled": true,
+      "weight": 3,
+      "difficulty": "Very Hard"
     },
     {
       "id": 67,
@@ -671,7 +803,9 @@
       "tracking": "cumulative",
       "target": 30,
       "minimumPlayers": 2,
-      "enabled": true
+      "enabled": true,
+      "weight": 3,
+      "difficulty": "Very Hard"
     },
     {
       "id": 68,
@@ -681,7 +815,9 @@
       "tracking": "board_state",
       "target": 3,
       "minimumPlayers": 2,
-      "enabled": true
+      "enabled": true,
+      "weight": 1,
+      "difficulty": "Extreme"
     },
     {
       "id": 69,
@@ -691,7 +827,9 @@
       "tracking": "cumulative",
       "target": 5,
       "minimumPlayers": 2,
-      "enabled": true
+      "enabled": true,
+      "weight": 5,
+      "difficulty": "Hard"
     },
     {
       "id": 70,
@@ -701,7 +839,9 @@
       "tracking": "cumulative",
       "target": 15,
       "minimumPlayers": 2,
-      "enabled": true
+      "enabled": true,
+      "weight": 3,
+      "difficulty": "Very Hard"
     },
     {
       "id": 71,
@@ -711,7 +851,9 @@
       "tracking": "special",
       "target": null,
       "minimumPlayers": 4,
-      "enabled": true
+      "enabled": true,
+      "weight": 1,
+      "difficulty": "Extreme"
     },
     {
       "id": 72,
@@ -721,7 +863,9 @@
       "tracking": "board_state",
       "target": 10,
       "minimumPlayers": 2,
-      "enabled": true
+      "enabled": true,
+      "weight": 3,
+      "difficulty": "Very Hard"
     },
     {
       "id": 73,
@@ -731,7 +875,9 @@
       "tracking": "cumulative",
       "target": 30,
       "minimumPlayers": 2,
-      "enabled": true
+      "enabled": true,
+      "weight": 8,
+      "difficulty": "Moderate"
     },
     {
       "id": 74,
@@ -741,7 +887,9 @@
       "tracking": "consecutive",
       "target": 7,
       "minimumPlayers": 2,
-      "enabled": true
+      "enabled": true,
+      "weight": 8,
+      "difficulty": "Moderate"
     },
     {
       "id": 75,
@@ -751,7 +899,9 @@
       "tracking": "single_turn",
       "target": 20,
       "minimumPlayers": 2,
-      "enabled": true
+      "enabled": true,
+      "weight": 8,
+      "difficulty": "Moderate"
     },
     {
       "id": 76,
@@ -761,7 +911,9 @@
       "tracking": "cumulative",
       "target": 20,
       "minimumPlayers": 2,
-      "enabled": true
+      "enabled": true,
+      "weight": 5,
+      "difficulty": "Hard"
     },
     {
       "id": 77,
@@ -771,7 +923,9 @@
       "tracking": "cumulative",
       "target": 25,
       "minimumPlayers": 2,
-      "enabled": true
+      "enabled": true,
+      "weight": 5,
+      "difficulty": "Hard"
     },
     {
       "id": 78,
@@ -781,7 +935,9 @@
       "tracking": "special",
       "target": null,
       "minimumPlayers": 4,
-      "enabled": true
+      "enabled": true,
+      "weight": 3,
+      "difficulty": "Very Hard"
     },
     {
       "id": 79,
@@ -791,7 +947,9 @@
       "tracking": "per_opponent",
       "target": 5,
       "minimumPlayers": 4,
-      "enabled": true
+      "enabled": true,
+      "weight": 1,
+      "difficulty": "Extreme"
     },
     {
       "id": 80,
@@ -801,7 +959,9 @@
       "tracking": "achievement",
       "target": 1,
       "minimumPlayers": 4,
-      "enabled": true
+      "enabled": true,
+      "weight": 10,
+      "difficulty": "Easy"
     },
     {
       "id": 81,
@@ -811,7 +971,9 @@
       "tracking": "single_turn",
       "target": 20,
       "minimumPlayers": 2,
-      "enabled": true
+      "enabled": true,
+      "weight": 5,
+      "difficulty": "Hard"
     },
     {
       "id": 82,
@@ -821,7 +983,9 @@
       "tracking": "cumulative",
       "target": 50,
       "minimumPlayers": 2,
-      "enabled": true
+      "enabled": true,
+      "weight": 3,
+      "difficulty": "Very Hard"
     },
     {
       "id": 83,
@@ -831,7 +995,9 @@
       "tracking": "cumulative",
       "target": 30,
       "minimumPlayers": 2,
-      "enabled": true
+      "enabled": true,
+      "weight": 3,
+      "difficulty": "Very Hard"
     },
     {
       "id": 84,
@@ -841,7 +1007,9 @@
       "tracking": "cumulative",
       "target": 10,
       "minimumPlayers": 2,
-      "enabled": true
+      "enabled": true,
+      "weight": 3,
+      "difficulty": "Very Hard"
     },
     {
       "id": 85,
@@ -851,7 +1019,9 @@
       "tracking": "board_state",
       "target": 7,
       "minimumPlayers": 2,
-      "enabled": true
+      "enabled": true,
+      "weight": 3,
+      "difficulty": "Very Hard"
     },
     {
       "id": 86,
@@ -861,7 +1031,9 @@
       "tracking": "board_state",
       "target": 5,
       "minimumPlayers": 2,
-      "enabled": true
+      "enabled": true,
+      "weight": 3,
+      "difficulty": "Very Hard"
     },
     {
       "id": 87,
@@ -871,7 +1043,9 @@
       "tracking": "cumulative",
       "target": 5,
       "minimumPlayers": 2,
-      "enabled": true
+      "enabled": true,
+      "weight": 1,
+      "difficulty": "Extreme"
     },
     {
       "id": 88,
@@ -881,7 +1055,9 @@
       "tracking": "cumulative",
       "target": 15,
       "minimumPlayers": 2,
-      "enabled": true
+      "enabled": true,
+      "weight": 5,
+      "difficulty": "Hard"
     },
     {
       "id": 89,
@@ -891,7 +1067,9 @@
       "tracking": "single_turn",
       "target": 30,
       "minimumPlayers": 2,
-      "enabled": true
+      "enabled": true,
+      "weight": 5,
+      "difficulty": "Hard"
     },
     {
       "id": 90,
@@ -901,7 +1079,9 @@
       "tracking": "single_turn",
       "target": 30,
       "minimumPlayers": 2,
-      "enabled": true
+      "enabled": true,
+      "weight": 3,
+      "difficulty": "Very Hard"
     },
     {
       "id": 91,
@@ -911,7 +1091,9 @@
       "tracking": "consecutive",
       "target": 7,
       "minimumPlayers": 2,
-      "enabled": true
+      "enabled": true,
+      "weight": 3,
+      "difficulty": "Very Hard"
     },
     {
       "id": 92,
@@ -921,7 +1103,9 @@
       "tracking": "cumulative",
       "target": 15,
       "minimumPlayers": 2,
-      "enabled": true
+      "enabled": true,
+      "weight": 3,
+      "difficulty": "Very Hard"
     },
     {
       "id": 93,
@@ -931,7 +1115,9 @@
       "tracking": "cumulative",
       "target": 7,
       "minimumPlayers": 2,
-      "enabled": true
+      "enabled": true,
+      "weight": 3,
+      "difficulty": "Very Hard"
     },
     {
       "id": 94,
@@ -941,7 +1127,9 @@
       "tracking": "cumulative",
       "target": 3,
       "minimumPlayers": 2,
-      "enabled": true
+      "enabled": true,
+      "weight": 3,
+      "difficulty": "Very Hard"
     },
     {
       "id": 95,
@@ -951,7 +1139,9 @@
       "tracking": "cumulative",
       "target": 20,
       "minimumPlayers": 2,
-      "enabled": true
+      "enabled": true,
+      "weight": 5,
+      "difficulty": "Hard"
     },
     {
       "id": 96,
@@ -961,7 +1151,9 @@
       "tracking": "cumulative",
       "target": 10,
       "minimumPlayers": 2,
-      "enabled": true
+      "enabled": true,
+      "weight": 3,
+      "difficulty": "Very Hard"
     },
     {
       "id": 97,
@@ -971,7 +1163,9 @@
       "tracking": "distinct",
       "target": 5,
       "minimumPlayers": 2,
-      "enabled": true
+      "enabled": true,
+      "weight": 8,
+      "difficulty": "Moderate"
     },
     {
       "id": 98,
@@ -981,7 +1175,9 @@
       "tracking": "single_turn",
       "target": 30,
       "minimumPlayers": 2,
-      "enabled": true
+      "enabled": true,
+      "weight": 5,
+      "difficulty": "Hard"
     },
     {
       "id": 99,
@@ -991,7 +1187,9 @@
       "tracking": "cumulative",
       "target": 20,
       "minimumPlayers": 2,
-      "enabled": true
+      "enabled": true,
+      "weight": 5,
+      "difficulty": "Hard"
     },
     {
       "id": 100,
@@ -1001,7 +1199,9 @@
       "tracking": "composite",
       "target": 2,
       "minimumPlayers": 2,
-      "enabled": true
+      "enabled": true,
+      "weight": 1,
+      "difficulty": "Extreme"
     },
     {
       "id": 101,
@@ -1011,7 +1211,9 @@
       "tracking": "none",
       "target": 0,
       "minimumPlayers": 2,
-      "enabled": true
+      "enabled": true,
+      "weight": 3,
+      "difficulty": "Special"
     }
   ]
 }
